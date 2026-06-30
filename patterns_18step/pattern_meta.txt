@@ -1,0 +1,13 @@
+width=1920
+height=1080
+active_width=1920
+active_height=1080
+offset_x=0
+offset_y=0
+gray_bits_x=6
+gray_bits_y=6
+periods_x=64
+periods_y=64
+phase_steps=3
+gamma_encode=False
+gamma=2.2
